@@ -1,5 +1,5 @@
 # Machine-Learning
 
 Aurelian Alfreda
-Jessica Jeslyn
+Jessica Jeslyn Sutanto
 Chatrina Citra Patricia Hutabarat
